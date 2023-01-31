@@ -9,7 +9,7 @@ What is new?
 * Greater flexibility in task delegation
 * General performance improvements
 
-**## Release Highlights**
+## Release Highlight
  
 ✨ We added a new brick to the wall that lets you design search experiences unique to each user.
 Introducing "Perspective Builder", a module with which you can easily configure purpose-specific search perspectives and control the processed data that users may access, increasing application data governance.
