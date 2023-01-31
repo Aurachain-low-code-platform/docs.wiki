@@ -2,7 +2,6 @@ Aurachain v3.16 comes with new breezy updates perfect for the start of summer. L
 	 
 ## Release Highlights
  
-
 **✨ Import or create blockchain wallets using a simple UI that simplifies blockchain connection setup**
 
 Aurachain now allows users to sign smart contracts by importing or creating new blockchain wallets. And because the application builder is in charge of configuring the blockchain connection settings, this is all done through a simple, intuitive interface.
