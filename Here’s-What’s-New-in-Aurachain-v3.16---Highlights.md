@@ -1,6 +1,6 @@
 Aurachain v3.16 comes with new breezy updates perfect for the start of summer. Let us walk you through the most important ones.
  	 	 
-**## Release Highlights**
+# ## **## Release Highlights**
  
 
 **✨ Import or create blockchain wallets using a simple UI that simplifies blockchain connection setup**
@@ -23,6 +23,7 @@ The publish an application command now has its own permission, allowing applicat
 **✨ Improve the readability of your documents and email notifications with number formatting**
 
 In order to help Aurachain's users who deal with financial data, we've included the option to format any number inserted in document templates and email notifications.
+
 ![](https://aurachain.ch/wp-content/uploads/2022/05/2Aurachain_3.16_number_formatting.webp)
 
 
